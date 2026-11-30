@@ -20,3 +20,4 @@
 - [Налаштування проєкту в Jira](./jira-setup.md)
 - [План часу та вартості](./docs/time-cost-plan.md)
 - [Jira Roadmap](https://nubip-team-wcmcv7ps.atlassian.net/jira/software/projects/HUR/boards/1/timeline)
+- [Ресурсний план](./docs/resources.md)
